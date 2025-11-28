@@ -1,0 +1,16 @@
+# requirements.txt
+
+python==3.12.6
+
+# Base de datos vectorial
+chromadb==0.5.23
+
+# OpenAI API
+openai==1.57.2
+
+# Embeddings locales
+sentence-transformers==3.3.1
+
+# Dependencias para sentence-transformers
+transformers==4.47.1
+torch==2.5.1
